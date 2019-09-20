@@ -1,3 +1,7 @@
+#### Ruby
+
+1. [IO in Ruby](https://thoughtbot.com/blog/io-in-ruby)
+
 #### Ruby on Rails
 
 1. [The Detailed Guide on How Ajax Works with Ruby on Rails](https://launchschool.com/blog/the-detailed-guide-on-how-ajax-works-with-ruby-on-rails)
