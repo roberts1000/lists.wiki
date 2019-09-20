@@ -19,3 +19,7 @@ Welcome to the lists wiki!
 
 1. [Awesome Ruby](https://awesome-ruby.com/) - A categorized collection of Ruby libraries, tools, frameworks and software.
 1. [Truemail](https://github.com/rubygarage/truemail) - A Ruby Gem email validator.
+
+### Ruby on Rails
+
+1. [The Detailed Guide on How Ajax Works with Ruby on Rails (Article)](https://launchschool.com/blog/the-detailed-guide-on-how-ajax-works-with-ruby-on-rails)
