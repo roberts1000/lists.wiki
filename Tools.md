@@ -20,3 +20,7 @@
 
 1. [Awesome Ruby](https://awesome-ruby.com/) - A categorized collection of Ruby libraries, tools, frameworks and software.
 1. [Truemail](https://github.com/rubygarage/truemail) - A Ruby Gem email validator.
+
+### Security
+
+1. [Surveillance Self-Defense](https://ssd.eff.org/) - Tips, Tools and How-Tos for Safer Online Communications
