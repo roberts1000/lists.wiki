@@ -11,7 +11,7 @@ Welcome to the lists wiki!
 
 ### Quotes
 
-1. [codewisdom](https://twitter.com/codewisdom) - Computer programming wisdom and quotes from throughout the years.
+1. [codewisdom (Twitter)](https://twitter.com/codewisdom) - Computer programming wisdom and quotes from throughout the years.
 
 ### Ruby
 
