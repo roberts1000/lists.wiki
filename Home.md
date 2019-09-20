@@ -7,7 +7,9 @@ Welcome to the lists wiki!
 
 ### Live Coding
 
+1. [Codepen](https://codepen.io/) - A JavaScript, CSS, HTML playground.
 1. [DB Fiddle](https://www.db-fiddle.com/) - A SQL Database Playground.
+1. [JS Fiddle](https://jsfiddle.net/) - A JavaScript, CSS, HTML CoffeeScript playground.
 
 ### Quotes
 
