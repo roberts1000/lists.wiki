@@ -11,4 +11,4 @@ Welcome to the lists wiki!
 
 ### Ruby
 
-1. [Awesome Ruby](https://awesome-ruby.com/) - A categorized collection of Ruby libraries, tools, frameworks and software. 
+1. [Awesome Ruby](https://awesome-ruby.com/) - A categorized collection of Ruby libraries, tools, frameworks and software
