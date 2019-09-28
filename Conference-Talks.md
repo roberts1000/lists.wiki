@@ -10,3 +10,4 @@
 1. [The Elusive Attribute](https://www.youtube.com/watch?v=PNNrmNTQx2s) 
 1. [Getting Unstuck](https://www.youtube.com/watch?v=3XscuivvUzI)
 1. [Rails Security at Scale](https://www.youtube.com/watch?v=MpsrQKieytY)
+1. [New HotN+1ness- Hard lessons migrating from Rest to GraphQL](https://www.youtube.com/watch?v=gMm4andQdh0)
