@@ -1,6 +1,7 @@
 #### RailsConf 2019
 
 1. [Inside Rails](https://www.youtube.com/watch?v=eK_JVdWOssI)
+1. [Modern Cryptography for the Absolute Beginner](https://www.youtube.com/watch?v=-cqD_SVXyEo)
 1. [Coding with an Organized Mind](https://www.youtube.com/watch?v=qUNuGqVQ-FI)
 1. [rails db:migrate:safely](https://www.youtube.com/watch?v=KROgsx5zosA)
 1. [Profiling and Benchmarking](https://www.youtube.com/watch?v=XL51vf-XBTs)
