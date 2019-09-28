@@ -9,3 +9,4 @@
 1. [Database Design for Beginners](https://www.youtube.com/watch?v=1VsSXRPEBo0)
 1. [The Elusive Attribute](https://www.youtube.com/watch?v=PNNrmNTQx2s) 
 1. [Getting Unstuck](https://www.youtube.com/watch?v=3XscuivvUzI)
+1. [Rails Security at Scale](https://www.youtube.com/watch?v=MpsrQKieytY)
