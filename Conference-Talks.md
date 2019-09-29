@@ -12,4 +12,4 @@
 1. [Getting Unstuck](https://www.youtube.com/watch?v=3XscuivvUzI)
 1. [Rails Security at Scale](https://www.youtube.com/watch?v=MpsrQKieytY)
 1. [New HotN+1ness- Hard lessons migrating from Rest to GraphQL](https://www.youtube.com/watch?v=gMm4andQdh0)
-1. [RailsConf 2019 - Zeitwerk: A new code loader](https://www.youtube.com/watch?v=ulCBLpCU6aY)
+1. [Zeitwerk: A new code loader](https://www.youtube.com/watch?v=ulCBLpCU6aY)
