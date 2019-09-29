@@ -1,4 +1,4 @@
-#### RailsConf 2019
+#### Best of RailsConf 2019 (86 total presentations)
 
 1. [Inside Rails](https://www.youtube.com/watch?v=eK_JVdWOssI)
 1. [Modern Cryptography for the Absolute Beginner](https://www.youtube.com/watch?v=-cqD_SVXyEo)
