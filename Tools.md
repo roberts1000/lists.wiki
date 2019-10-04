@@ -16,6 +16,14 @@
 
 1. [codewisdom (Twitter)](https://twitter.com/codewisdom) - Computer programming wisdom and quotes from throughout the years.
 
+### Performance
+
+1. [Peek](https://github.com/peek/peek) - A profiling tool built at GitHub to peek into Rails applications.
+
+### PDF
+
+1. [HexaPDF](https://hexapdf.gettalong.org/news/2019/hexapdf-0-10-0-and-new-website.html) - A PDF generation library for Ruby.
+
 #### Ruby
 
 1. [Awesome Ruby](https://awesome-ruby.com/) - A categorized collection of Ruby libraries, tools, frameworks and software.
