@@ -36,6 +36,7 @@
 #### Security
 
 1. [Surveillance Self-Defense](https://ssd.eff.org/) - Tips, Tools and How-Tos for Safer Online Communications
+1. [is-website-vulnerable](https://github.com/lirantal/is-website-vulnerable) - Scan the JS for a website.
 
 #### Vagrant
 
