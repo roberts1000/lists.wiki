@@ -8,6 +8,10 @@
 1. [DB Fiddle](https://www.db-fiddle.com/) - A SQL Database Playground.
 1. [JS Fiddle](https://jsfiddle.net/) - A JavaScript, CSS, HTML CoffeeScript playground.
 
+#### Misc.
+
+1. [Free For](https://free-for.dev) - A list of free tools/services for developers.
+
 #### Networking
 
 1. [Shodan](https://www.shodan.io/) - A search engine for IoT.
