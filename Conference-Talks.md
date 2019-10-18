@@ -14,6 +14,4 @@
 1. [New HotN+1ness- Hard lessons migrating from Rest to GraphQL](https://www.youtube.com/watch?v=gMm4andQdh0)
 1. [Zeitwerk: A new code loader](https://www.youtube.com/watch?v=ulCBLpCU6aY)
 
-#### Pivotal SpringOne 2019
-
-1. [Playlist](https://www.youtube.com/playlist?list=PLAdzTan_eSPRlQ8t4TU5c-AB4SHV939M6)
+#### Pivotal SpringOne 2019 [All Videos](https://www.youtube.com/playlist?list=PLAdzTan_eSPRlQ8t4TU5c-AB4SHV939M6)
