@@ -1,3 +1,7 @@
+####
+
+1. [How to Run Speed Test at the Command Line](https://www.putorius.net/speed-test-command-line.html)
+
 #### Ruby
 
 1. [IO in Ruby](https://thoughtbot.com/blog/io-in-ruby)
