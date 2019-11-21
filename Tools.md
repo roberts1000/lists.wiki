@@ -11,6 +11,7 @@
 #### Misc.
 
 1. [Free For](https://free-for.dev) - A list of free tools/services for developers.
+1. [Stackshare](https://stackshare.io/) - A list of preferred software tools.
 
 #### Networking
 
