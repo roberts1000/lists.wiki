@@ -11,6 +11,10 @@
 1. [The Detailed Guide on How Ajax Works with Ruby on Rails](https://launchschool.com/blog/the-detailed-guide-on-how-ajax-works-with-ruby-on-rails)
 1. [Different Ways to Set Attributes in ActiveRecord (Rails 4)](https://davidverhasselt.com/set-attributes-in-activerecord/)
 
+#### Software Development
+
+1. [Fundamental Laws of Software Development](https://exceptionnotfound.net/fundamental-laws-of-software-development/)
+
 #### Vagrant
 
 1. [Getting Started](https://www.vagrantup.com/intro/getting-started/)
