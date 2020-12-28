@@ -19,7 +19,7 @@
 
 1. [The Little Mocker](https://blog.cleancoder.com/uncle-bob/2014/05/14/TheLittleMocker.html)
 1. [Test are an Implementation Detail](https://tanzu.vmware.com/content/blog/tests-are-an-implementation-detail)
-1. [TDD the Bad Parts](https://www.infoq.com/presentations/tdd-bad-parts/)
+1. [TDD the Bad Parts [Video]](https://www.infoq.com/presentations/tdd-bad-parts/)
 
 #### Vagrant
 
