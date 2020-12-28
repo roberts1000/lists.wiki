@@ -5,3 +5,4 @@
 #### TDD
 
 1. [Test Driven Development by Example](https://www.amazon.com/Test-Driven-Development-Kent-Beck/dp/0321146530) - by Kent Beck
+1. [xUnit Text Patterns](https://www.amazon.com/xUnit-Test-Patterns-Refactoring-Code/dp/0131495054) - by Gerard Meszaros
